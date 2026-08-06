@@ -27,7 +27,7 @@ function reducer(State, action) {
           return state;
     }
 }
-export function ChatProvider{ children }
+export function ChatProvider({ children })
  {
     const [state, dispatch] = useReducer(reducer, initialState);
     return (
